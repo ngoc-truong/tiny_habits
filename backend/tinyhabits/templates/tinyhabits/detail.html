@@ -1,0 +1,6 @@
+<h1>{{aspiration.title }}</h1>
+<ul>
+  {% for behavior in aspiration.behaviors.all %}
+  <li>{{ behavior.title }}: {{behavior.description}}</li>
+  {% endfor %}
+</ul>
